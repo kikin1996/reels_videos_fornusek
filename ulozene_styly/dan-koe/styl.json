@@ -1,0 +1,31 @@
+{
+ "id": "dan-koe",
+ "nazev": "Čárová schémata",
+ "popis": "Černá plocha a jednoduchá bílá schémata, která vysvětlují myšlenku.",
+ "video": "axE3Z_dYWfc",
+ "casy": [
+  2.83,
+  4.7,
+  29.08,
+  36.58,
+  44.08
+ ],
+ "rozbor": {
+  "barvy": "Černá a bílá, občas jedna barva",
+  "pismo": "Tenké geometrické, titulky dole",
+  "grafika": "Kruhy, body, čáry, šipky, vrstvy",
+  "pohyb": "Bod jede po čáře, schéma se kreslí",
+  "prechody": "Tvrdý střih do černé"
+ },
+ "postup": "Základ: scény z vytvořených stylů kreslené jen čárou. Nejrychlejší na postavení.",
+ "titul": "How To Recreate The Dan Koe VIRAL Editing Style (After Effects Tutorial)",
+ "autor": "Victor Tosky",
+ "url": "https://www.youtube.com/watch?v=axE3Z_dYWfc",
+ "snimky": [
+  "4.jpg",
+  "3.jpg",
+  "5.jpg",
+  "1.jpg",
+  "2.jpg"
+ ]
+}

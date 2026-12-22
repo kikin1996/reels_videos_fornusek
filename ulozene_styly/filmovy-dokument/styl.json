@@ -1,0 +1,33 @@
+{
+ "id": "filmovy-dokument",
+ "nazev": "Filmový dokument",
+ "popis": "Tmavé záběry, červené klíčové slovo, střídání s černobílou.",
+ "video": "53mmL3hm-kg",
+ "casy": [
+  0.95,
+  4.7,
+  14.07,
+  15.95,
+  23.45,
+  36.58
+ ],
+ "rozbor": {
+  "barvy": "Černá, bílá a krvavě červená",
+  "pismo": "Úzká verzálková a patková kurzíva",
+  "grafika": "Psací stroj na papíře, kroužkování červenou",
+  "pohyb": "Pomalé nájezdy, slova ve větě naskakují",
+  "prechody": "Střih do černobílé"
+ },
+ "postup": "Základ: plakat a typo. Dodělat černobílé úseky záběru, psací stroj a kroužky.",
+ "titul": "One Layer Deeper | Motivational Reel Edit | Kinetic Typography & Captions",
+ "autor": "SR Visualfx",
+ "url": "https://www.youtube.com/watch?v=53mmL3hm-kg",
+ "snimky": [
+  "6.jpg",
+  "3.jpg",
+  "2.jpg",
+  "4.jpg",
+  "5.jpg",
+  "1.jpg"
+ ]
+}

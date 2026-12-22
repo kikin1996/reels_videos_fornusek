@@ -1,4 +1,4 @@
-"""python uloz_styl.py <popis.json> - ulozi snimky stylu z YouTube do ulozene_styly/<id>/ (jen reference pro nas, nepublikovat, neni v gitu)
+"""python uloz_styl.py <popis.json> - ulozi snimky stylu z YouTube do ulozene_styly/<id>/ (jen reference pro nas, nepublikovat; v gitu jen v soukromem repozitari)
 popis.json: [{id, nazev, popis, video:'YouTube id', casy:[s,...], vyrez:[x,y,s,v] v podilech (nepovinne), rozbor:{barvy,pismo,grafika,pohyb,prechody}, postup}]"""
 import sys,os,json,subprocess as sp
 from concurrent.futures import ThreadPoolExecutor

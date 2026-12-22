@@ -1,0 +1,39 @@
+{
+ "id": "cerveny-editorial",
+ "nazev": "Červený časopis",
+ "popis": "Stránka časopisu: šedý papír, červené pruhy, vystřižený člověk.",
+ "video": "vNAbF3dGONQ",
+ "casy": [
+  12.2,
+  14.07,
+  19.64,
+  21.39,
+  23.45,
+  25.32
+ ],
+ "rozbor": {
+  "barvy": "Světle šedá, vínová a červená",
+  "pismo": "Patková kurzíva s tučným bezpatkovým, text i na výšku",
+  "grafika": "Vystřižený člověk na červeném obdélníku, fotky v rámečku",
+  "pohyb": "Papír se natáčí, prvky se vysouvají",
+  "prechody": "Posun stránky"
+ },
+ "postup": "Základ: kolaz a typo. Vystřižení postavy už umíme, dodělat rozvržení časopisu.",
+ "vyrez": [
+  0.095,
+  0.02,
+  0.25,
+  0.96
+ ],
+ "titul": "How to Edit Viral Instagram Reels from Scratch – Full Guide (After Effects – 2026 New Style)",
+ "autor": "Hamza Visualz ",
+ "url": "https://www.youtube.com/watch?v=vNAbF3dGONQ",
+ "snimky": [
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "1.jpg",
+  "6.jpg"
+ ]
+}

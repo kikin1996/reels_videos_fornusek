@@ -1,0 +1,31 @@
+{
+ "id": "tmavy-minimal",
+ "nazev": "Tmavý minimal",
+ "popis": "Klidné tmavé pozadí, bílý text a jedno modré slovo kurzívou.",
+ "video": "g9xoKm5DEeU",
+ "casy": [
+  0.1,
+  5.72,
+  7.6,
+  15.1,
+  30.1,
+  35.73
+ ],
+ "rozbor": {
+  "barvy": "Antracit a černá, modrý akcent",
+  "pismo": "Tenké bezpatkové, klíčové slovo patkovou kurzívou",
+  "grafika": "Karty v řadě, jemná mřížka, ikony v zaoblených čtvercích",
+  "pohyb": "Pomalé nájezdy, text se zaostří z rozmazání",
+  "prechody": "Rozostření"
+ },
+ "postup": "Základ: typo. Dodělat slovo kurzívou uvnitř věty a karty v mřížce.",
+ "titul": "How to Edit VIRAL Talking Head Videos Using ONLY Claude! (New Minimal Style)",
+ "autor": "Joseph | Video Editing",
+ "url": "https://www.youtube.com/watch?v=g9xoKm5DEeU",
+ "snimky": [
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg"
+ ]
+}

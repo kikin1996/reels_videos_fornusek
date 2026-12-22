@@ -1,0 +1,29 @@
+{
+ "id": "sepiova-kolaz",
+ "nazev": "Sépiová koláž",
+ "popis": "Staré fotky na zažloutlém papíře, retro plakát.",
+ "video": "AAu98APaQtI",
+ "casy": [
+  0.95,
+  4.7,
+  8.45,
+  10.32
+ ],
+ "rozbor": {
+  "barvy": "Zažloutlá, černá a šedá",
+  "pismo": "Téměř bez textu",
+  "grafika": "Historické výstřižky aut, budov a techniky",
+  "pohyb": "Prvky vyskakují zdola a kupí se na sebe",
+  "prechody": "Bez přechodů, scéna se postupně plní"
+ },
+ "postup": "Základ: styl kolaz se sépiovým papírem. Potřebuje fotky s volnou licencí.",
+ "titul": "Collage Animation",
+ "autor": "jakeaustinMEDIA",
+ "url": "https://www.youtube.com/watch?v=AAu98APaQtI",
+ "snimky": [
+  "3.jpg",
+  "4.jpg",
+  "2.jpg",
+  "1.jpg"
+ ]
+}

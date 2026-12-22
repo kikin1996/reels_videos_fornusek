@@ -1,0 +1,39 @@
+{
+ "id": "bezovy-minimal",
+ "nazev": "Béžový minimal s 3D objekty",
+ "popis": "Světlé béžové pozadí se stínem okna, oranžové detaily a 3D předměty.",
+ "video": "ulcyc8yD2Bo",
+ "casy": [
+  2.83,
+  6.58,
+  12.2,
+  15.95,
+  17.82,
+  19.7
+ ],
+ "rozbor": {
+  "barvy": "Béžová, oranžová, hnědý text",
+  "pismo": "Tenké bezpatkové s jedním slovem patkovou kurzívou",
+  "grafika": "Model domu, hodiny, obraz v rámu, oranžová cesta",
+  "pohyb": "Předměty se jemně vznášejí, cesta se kreslí",
+  "prechody": "Měkký posun a prolnutí"
+ },
+ "postup": "Základ: luxe ve světlé paletě. 3D předměty je potřeba vytvořit. Hodí se na reality a hypotéky.",
+ "vyrez": [
+  0.622,
+  0.1,
+  0.28,
+  0.8
+ ],
+ "titul": "Minimalist Reels Editing in After Effects | Full 40-Minute Masterclass + Free Project File",
+ "autor": "Sumama",
+ "url": "https://www.youtube.com/watch?v=ulcyc8yD2Bo",
+ "snimky": [
+  "1.jpg",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg"
+ ]
+}

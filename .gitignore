@@ -4,6 +4,8 @@
 !/.claude/
 # ukazky stylu (synteticky hlas, bez osob)
 !/inspirace/
+# reference z YouTube: JEN v soukromem repozitari
+!/ulozene_styly/
 # zvuky: licence neověřená, nepublikovat
 _system/hudba/
 _system/sfx/

@@ -1,0 +1,33 @@
+{
+ "id": "kresleny-dokument",
+ "nazev": "Kinematografický dokument",
+ "popis": "Ilustrované scény s hloubkou, zlaté nápisy, vyprávění příběhu.",
+ "video": "kuX_HBTjTmg",
+ "casy": [
+  2.83,
+  14.07,
+  17.83,
+  25.33,
+  27.2,
+  38.45
+ ],
+ "rozbor": {
+  "barvy": "Tmavá šedá a zlatá, scény v barvách filmu",
+  "pismo": "Tučné s kovovým přechodem",
+  "grafika": "Ilustrované obrazy rozdělené do vrstev",
+  "pohyb": "Kamera projíždí obrazem, vrstvy se rozestupují",
+  "prechody": "Průjezd oknem nebo objektem"
+ },
+ "postup": "Potřebuje obrázky na míru (placené generování, jen po odsouhlasení).",
+ "titul": "How to Edit Documentary Style Videos Like MagnatesMedia",
+ "autor": "Vane Motion",
+ "url": "https://www.youtube.com/watch?v=kuX_HBTjTmg",
+ "snimky": [
+  "6.jpg",
+  "5.jpg",
+  "3.jpg",
+  "2.jpg",
+  "4.jpg",
+  "1.jpg"
+ ]
+}

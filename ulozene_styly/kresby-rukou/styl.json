@@ -1,0 +1,31 @@
+{
+ "id": "kresby-rukou",
+ "nazev": "Kresby rukou přes video",
+ "popis": "Bílé ručně psané poznámky a šipky přímo kolem mluvčího.",
+ "video": "0kV0lDT66rY",
+ "casy": [
+  3.85,
+  7.6,
+  13.22,
+  15.1,
+  18.85
+ ],
+ "rozbor": {
+  "barvy": "Původní záběr, jen bílá čára",
+  "pismo": "Ruční písmo",
+  "grafika": "Šipky, podtržení, paprsky, poznámky",
+  "pohyb": "Čára se kreslí v čase řeči",
+  "prechody": "Bez přechodů, střih na slovo"
+ },
+ "postup": "Základ: kreslení čar už umíme. Dodělat ruční písmo a šipky, které sledují hlavu.",
+ "titul": "How I DRAW ON TOP Of My Videos! Easy Tutorial",
+ "autor": "Jamie Fenn",
+ "url": "https://www.youtube.com/watch?v=0kV0lDT66rY",
+ "snimky": [
+  "4.jpg",
+  "3.jpg",
+  "1.jpg",
+  "2.jpg",
+  "5.jpg"
+ ]
+}

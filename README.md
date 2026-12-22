@@ -13,6 +13,8 @@ Stejný text v každém stylu, jen kreslené scény, karty a přechody (hlas je 
 |:-:|:-:|:-:|:-:|:-:|
 | ![typo](inspirace/typo.gif) | ![kolaz](inspirace/kolaz.gif) | ![neon](inspirace/neon.gif) | ![luxe](inspirace/luxe.gif) | ![plakat](inspirace/plakat.gif) |
 
+Dalších **13 stylů od jiných tvůrců z YouTube** (se snímky a rozborem) je v [PREHLED.html](PREHLED.html) a ve studiu v záložce Uložené styly. Podle nich Claude postaví nový styl pro tvoje video. Snímky jsou jen pro inspiraci, nepublikovat.
+
 Každý styl jde zkombinovat s libovolnou ze 6 barevných palet (zlatá, vínová, lesní, korálová, fialová, černá) nebo s vlastními barvami.
 
 ## Instalace (jednou)

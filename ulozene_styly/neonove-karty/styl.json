@@ -1,0 +1,33 @@
+{
+ "id": "neonove-karty",
+ "nazev": "Plovoucí karty s ikonami",
+ "popis": "Průsvitné modré a červené karty před mluvčím, skleněné 3D symboly.",
+ "video": "mf4l1YsBmMU",
+ "casy": [
+  0.95,
+  2.83,
+  4.7,
+  10.32,
+  17.83,
+  27.2
+ ],
+ "rozbor": {
+  "barvy": "Modrá je dobře, červená špatně, tmavé karty",
+  "pismo": "Tučná verzálková, krátké popisky",
+  "grafika": "Karty se zářící ikonou, skleněný 3D uzel, procenta",
+  "pohyb": "Karty přiletí na slovo a naklánějí se",
+  "prechody": "Rychlý zoom do grafiky"
+ },
+ "postup": "Základ: neon a karty za rameny. Dodělat barvu karet podle významu.",
+ "titul": "How Kinetic Typography Makes Fast-Cut Talking-Head Videos Hit Harder",
+ "autor": "Ratio Studios ",
+ "url": "https://www.youtube.com/watch?v=mf4l1YsBmMU",
+ "snimky": [
+  "2.jpg",
+  "1.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg"
+ ]
+}
