@@ -4,6 +4,17 @@ Nahraješ surová videa, kde mluvíš do kamery. Systém z nich udělá hotový 
 
 Všechno dělá Claude Code. Ty jen schvaluješ v okně prohlížeče (studio).
 
+**Přehled celého systému** (styly, katalog grafiky, skilly, co je kde): po stažení otevři [PREHLED.html](PREHLED.html) v prohlížeči.
+
+## Inspirace: 5 stylů grafiky
+Stejný text v každém stylu, jen kreslené scény, karty a přechody (hlas je syntetický). Ve skutečném videu je mezi nimi mluvčí. Celá videa jsou ve složce [inspirace/](inspirace/).
+
+| Čistá typografie | Papírová koláž | Neon | Luxusní sklo | Plakát |
+|:-:|:-:|:-:|:-:|:-:|
+| ![typo](inspirace/typo.gif) | ![kolaz](inspirace/kolaz.gif) | ![neon](inspirace/neon.gif) | ![luxe](inspirace/luxe.gif) | ![plakat](inspirace/plakat.gif) |
+
+Každý styl jde zkombinovat s libovolnou ze 6 barevných palet (zlatá, vínová, lesní, korálová, fialová, černá) nebo s vlastními barvami.
+
 ## Instalace (jednou)
 Postup je v [_system/instalace.md](_system/instalace.md). Trvá zhruba 20 minut.
 

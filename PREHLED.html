@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talking head reels – co je v systému</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--panel2:#1e222b;--line:#2a2f3a;--tx:#e9ebf0;--mut:#9aa2b1;--acc:#ffc62e;--ok:#3ecf8e;--warn:#f5a623;--off:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.wrap{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+nav{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line);padding:22px 14px;background:#0c0e12}
+nav h1{font-size:15px;margin:0 0 4px}
+nav .sub{color:var(--mut);font-size:12px;margin-bottom:16px}
+nav a{display:block;padding:7px 9px;border-radius:7px;text-decoration:none;color:inherit;font-size:14px}
+nav a:hover{background:var(--panel)}
+main{padding:34px 44px 80px;max-width:1200px}
+h2{font-size:24px;margin:0 0 6px}
+section{border-top:1px solid var(--line);padding-top:28px;margin-top:34px}
+section:first-of-type{border:0;margin-top:0;padding-top:0}
+.lead{color:var(--mut);max-width:800px;margin:6px 0 18px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:1000px){.grid2,.grid3{grid-template-columns:1fr}.wrap{grid-template-columns:1fr}nav{display:none}main{padding:22px}}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.box h4{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--mut)}
+.box ul{margin:0;padding-left:18px}.box li{margin:3px 0}
+code{font:13px ui-monospace,Menlo,monospace;background:#0c0e12;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.cmd{display:block;font:13px ui-monospace,Menlo,monospace;background:#0c0e12;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;white-space:pre-wrap}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin:6px 0 4px}
+.step{flex:1;min-width:130px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.step b{display:block;font-size:14px;margin:4px 0 2px}.step span{font-size:12.5px;color:var(--mut)}
+.step .n{font-size:11px;color:var(--acc);font-weight:700;letter-spacing:.1em}
+.step.ok{border-color:#3b5f4b}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.vid{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .12s,border-color .12s}
+.vid:hover{transform:translateY(-2px);border-color:#555c6b}
+.vid img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+.vid div{padding:9px 11px}.vid b{display:block;font-size:14px}.vid span{font-size:12px;color:var(--mut)}
+.pal{display:flex;gap:4px;margin-top:6px}.pal i{flex:1;height:16px;border-radius:4px;display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+td.n{font:13px ui-monospace,Menlo,monospace;color:var(--acc);white-space:nowrap}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.t-ok{background:#163a2a;color:#7ee2b0}.t-mid{background:#3a2f14;color:#f3c66b}.t-off{background:#2a2d35;color:#a3a9b6}
+.tree{font:13px/1.7 ui-monospace,Menlo,monospace;white-space:pre;background:#0c0e12;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow:auto}
+.tree em{color:var(--mut);font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12.5px;background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.note{font-size:13px;color:var(--mut)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:9;flex-direction:column;gap:10px}
+.modal.on{display:flex}.modal video{max-height:86vh;max-width:92vw;border-radius:10px;background:#000}
+.modal .x{position:absolute;top:14px;right:22px;font-size:30px;cursor:pointer;color:#ccc}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <h1>Talking head reels</h1>
+  <div class="sub">Verze pro Mac a CapCut</div>
+  <a href="#co">Co systém dělá</a>
+  <a href="#postup">Postup</a>
+  <a href="#vystup">Výstup do CapCutu</a>
+  <a href="#inspirace">Inspirace: styly</a>
+  <a href="#katalog">Katalog grafiky</a>
+  <a href="#scenky">Scény a přechody</a>
+  <a href="#skilly">Skilly</a>
+  <a href="#obsah">Co je v repozitáři</a>
+  <a href="#pravidla">Pravidla</a>
+</nav>
+<main>
+
+<section id="co">
+  <h2>Co systém dělá</h2>
+  <p class="lead">Nahraješ surová videa, kde mluvíš do kamery. Claude Code z nich udělá hotový svislý reel 9:16: vystřihne pauzy a přeřeky, vybere dobré pokusy, přidá titulky, motion grafiku, kreslené scény a zvukové efekty. Ty jen schvaluješ v prohlížeči. Výsledek si doděláš v CapCutu.</p>
+  <div class="grid3">
+    <div class="box"><h4>Vstup</h4><ul><li>RAW videa do <code>raw footage/</code></li><li>volitelně <code>zadani.txt</code>: kdo mluví, téma, výzva</li><li>volitelně logo nebo produkt do <code>fotky/</code></li></ul></div>
+    <div class="box"><h4>Spuštění</h4><span class="cmd">/reel moje-video</span><span class="note">v Claude Code ve složce systému</span></div>
+    <div class="box"><h4>Výstup</h4><ul><li><code>nahled.mp4</code>: hotové video</li><li><code>capcut/</code>: vrstvy na doladění</li></ul></div>
+  </div>
+</section>
+
+<section id="postup">
+  <h2>Postup</h2>
+  <p class="lead">Všechno se schvaluje ve <b>studiu</b>, které se samo otevře v prohlížeči. Render začne až po schválení střihu a storyboardu, takže se nic zbytečně nepřepočítává.</p>
+  <div class="flow">
+    <div class="step"><span class="n">1</span><b>Příprava</b><span>Přepis řeči (Whisper), kontrola jmen podle zadání</span></div>
+    <div class="step ok"><span class="n">2 · STUDIO</span><b>Hrubý střih</b><span>Pryč pauzy, přeřeky a horší pokusy</span></div>
+    <div class="step ok"><span class="n">3 · STUDIO</span><b>Styl a barvy</b><span>Výběr z 5 stylů a 6 palet podle náhledů</span></div>
+    <div class="step ok"><span class="n">4 · STUDIO</span><b>Storyboard</b><span>Co bude kdy na obrazovce, po scénách</span></div>
+    <div class="step ok"><span class="n">5 · STUDIO</span><b>Video a poznámky</b><span>Náhled, poznámky k času, nezávislá kontrola</span></div>
+    <div class="step ok"><span class="n">6 · STUDIO</span><b>Zvuky</b><span>Efekty ztlumit nebo vypnout</span></div>
+    <div class="step"><span class="n">7</span><b>Finální render</b><span>Hotové video a vrstvy pro CapCut</span></div>
+  </div>
+  <p class="note">„Rovnou“ = přeskočit schvalování. „Udělej druhý hook“ nebo „verzi v červené“ = varianty pro A/B test.</p>
+</section>
+
+<section id="vystup">
+  <h2>Výstup do CapCutu</h2>
+  <div class="box" style="margin-top:12px"><table>
+    <tr><th>Soubor ve <code>vystup/</code></th><th>Co to je</th><th>Jak použít v CapCutu</th></tr>
+    <tr><td class="n">nahled.mp4</td><td>Hotové video se vším (obraz, grafika, zvuk)</td><td>Vložit, doladit barvy, případně přidat hudbu, exportovat</td></tr>
+    <tr><td class="n">capcut/zaklad.mov</td><td>Sestříhaný obraz bez grafiky (ProRes)</td><td>Hlavní stopa</td></tr>
+    <tr><td class="n">capcut/grafika_alpha.mov</td><td>Jen grafika s průhledností (ProRes 4444)</td><td>Stopa <b>nad</b> základem</td></tr>
+    <tr><td class="n">capcut/hlas.wav · sfx.wav · hudba.wav</td><td>Zvuk po stopách</td><td>Každou ztlumit zvlášť</td></tr>
+  </table></div>
+  <p class="note">Buď <code>nahled.mp4</code>, nebo vrstvy z <code>capcut/</code>, ne obojí naráz, jinak bude grafika i zvuk dvakrát.</p>
+</section>
+
+<section id="inspirace">
+  <h2>Inspirace: 5 stylů</h2>
+  <p class="lead">Stejný 25s text vyrenderovaný v každém stylu, jen s kreslenými scénami, kartami a přechody. Ve skutečném videu je mezi scénami mluvčí a texty sedí na něm. Hlas je syntetický, slouží jen pro ukázku. Kliknutím se video přehraje.</p>
+  <div class="vids" id="styly"></div>
+  <h3 style="font-size:15px;margin:24px 0 10px">Barevné palety (kombinují se s libovolným stylem)</h3>
+  <div class="grid3" id="palety"></div>
+</section>
+
+<section id="katalog">
+  <h2>Katalog motion grafiky</h2>
+  <p class="lead">Každá grafika má název. Stačí napsat třeba „dej /jmenovka na začátek: Jana Nováková, výživová poradkyně“ nebo „na ‚30 let‘ dej /text-za-hlavou“. Bez přání vybere Claude 2–4 položky, které sedí k obsahu.</p>
+  <div class="box"><table id="kat"></table></div>
+</section>
+
+<section id="scenky">
+  <h2>Kreslené scény a přechody</h2>
+  <div class="grid2" style="margin-top:12px">
+    <div class="box"><h4>Kreslené scény (b-roll)</h4><div class="chips"><span class="chip">dům</span><span class="chip">kalendář (rok 1–30)</span><span class="chip">splátky</span><span class="chip">graf</span><span class="chip">úroky</span><span class="chip">smlouva</span><span class="chip">telefon</span></div><p class="note">Pro jiný obor (výživa, fitness…) Claude nakreslí novou scénu a ta pak funguje ve všech stylech.</p></div>
+    <div class="box"><h4>Krycí přechody</h4><div class="chips"><span class="chip">pruhy</span><span class="chip">trhaný papír</span><span class="chip">kruh</span><span class="chip">bloky</span><span class="chip">světlo</span><span class="chip">rozostření</span><span class="chip">vír</span></div><p class="note">Každý styl má své výchozí. Množství grafiky: méně, středně, hodně.</p></div>
+  </div>
+</section>
+
+<section id="skilly">
+  <h2>Skilly</h2>
+  <p class="lead">Skilly jsou v <code>.claude/skills/</code> a Claude Code je načte sám. Hlavní je <code>reel</code>, ostatní jsou doplňky.</p>
+  <div class="box"><table id="sk"></table></div>
+</section>
+
+<section id="obsah">
+  <h2>Co je v repozitáři</h2>
+  <div class="grid2" style="margin-top:12px">
+<div class="tree">talking-head-reels/
+├── README.md            <em>návod krok za krokem</em>
+├── PREHLED.html         <em>tahle stránka</em>
+├── CLAUDE.md            <em>pravidla pro Clauda</em>
+├── STYL.md              <em>pravidla vzhledu</em>
+├── KATALOG.md           <em>pojmenované grafiky</em>
+├── inspirace/           <em>ukázky stylů (mp4, gif, jpg)</em>
+├── .claude/
+│   ├── skills/          <em>reel + 23 doplňků</em>
+│   └── agents/          <em>kontrola-reelu</em>
+└── _system/
+    ├── studio.py/.html  <em>studio v prohlížeči</em>
+    ├── reel.py          <em>engine (obraz)</em>
+    ├── beaty.py         <em>render po úsecích</em>
+    ├── styl.py          <em>stavebnice plánu</em>
+    ├── vzhledy.py       <em>styly a palety</em>
+    ├── scena.py         <em>kresby a přechody</em>
+    ├── zvuk.py          <em>zvukový design</em>
+    ├── prepis.py        <em>přepis (Whisper)</em>
+    ├── fonty/ modely/   <em>písma (OFL), detekce obličeje</em>
+    └── instalace.md     <em>instalace na Mac</em></div>
+    <div class="box"><h4>Co v repozitáři není (a proč)</h4><ul>
+      <li><b>Projekty a videa</b>: velké soubory a osobní údaje. Vznikají jen u tebe v počítači.</li>
+      <li><b>Hudba a zvukové efekty</b> (<code>_system/hudba</code>, <code>_system/sfx</code>): neověřená licence, dostaneš je zvlášť.</li>
+      <li><b>Python prostředí</b> (<code>.venv</code>) a model RobustVideoMatting: nainstaluješ podle <code>_system/instalace.md</code>.</li>
+      <li><b>Uložené šablony a styly z YouTube</b>: obsahují cizí snímky.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="pravidla">
+  <h2>Pravidla systému</h2>
+  <div class="box" style="margin-top:12px"><ul>
+    <li>Čísla, ceny, jména a názvy bere jen z řeči nebo ze <code>zadani.txt</code>, nikdy si je nevymýšlí.</li>
+    <li>Barvy záběrů nemění, ty ladíš v CapCutu. Originální videa nikdy nepřepisuje.</li>
+    <li>Mluvčí je na obrazovce aspoň polovinu času, texty nezakrývají obličej a drží se v bezpečné zóně Instagramu.</li>
+    <li>RGB rozklad a orbit jen na výslovné přání.</li>
+    <li>Stock záběry nebo placené generování jen s tvým souhlasem.</li>
+  </ul></div>
+</section>
+</main>
+</div>
+<div class="modal" id="modal"><span class="x" id="mx">×</span><video id="mv" controls playsinline></video></div>
+<script>
+const STYLY=[['typo','Čistá typografie','Velká tučná písmena, plné barvy, klid.','zlata'],['kolaz','Papírová koláž','Trhaný papír, vystřihovánky, stop-motion.','koral'],['neon','Neon','Svítící linky, tmavé pozadí, světelné přechody.','fialova'],['luxe','Luxusní sklo','Patkové písmo, lesklé plochy, měkká světla.','vinova'],['plakat','Plakát','Obří úzká písmena, obrysy, komiksová energie.','cerna']];
+const PAL={zlata:['Půlnoc a zlatá','#10182b','#1d2c50','#ffc62e','#5bb8ff'],vinova:['Vínová a krémová','#5f0d1c','#861b31','#f5dfae','#ff8160'],lesni:['Lesní a limetka','#0f3b2e','#185a46','#c3f266','#ffd9a0'],koral:['Krémová a korálová','#f4ecdc','#e6d8bb','#f0523d','#1f5f78'],fialova:['Fialová a růžová','#23104a','#3f1d82','#ff6db0','#7ce7ff'],cerna:['Černá a červená','#121214','#2b2b30','#ff4136','#f1efe9']};
+const KAT=[['/hook','Velký text za hlavou hned na prvním snímku, přejede přes něj lesk.'],['/titulky','Běžná řeč po 1–2 slovech na hrudi.'],['/karty-za-rameny','Skleněné kartičky vedle hlavy: popisek, číslo s odpočtem, štítek.'],['/sklo-graf','Panel z mléčného skla s číslem a rostoucími sloupci.'],['/samolepka','Zamrzlý snímek, postava vystřižená jako samolepka s bílým obrysem.'],['/jmenovka','Šikmá cedulka se jménem a štítek s rolí.'],['/text-za-hlavou','Obrovské písmo za hlavou, hlava ho překrývá.'],['/neon-ikona','Svítící čárová ikona, nakreslí se a problikne.'],['/3d-ikona','Barevná emoji ikona, naskočí a vznáší se.'],['/kombo','Tři vrstvy písma: tenký řádek, tučná kurzíva, psané písmo.'],['/fokus','Rohové závorky kolem obličeje, rozmazané pozadí.'],['/foto-v-ruce','Plovoucí fotka s popiskem (z fotky/).'],['/penize','Výbuch bankovek přes obraz.'],['/karta-plna','Celoobrazová karta s typografií a odpočtem čísla.'],['/broll','Záběr přes celou obrazovku, volitelně černobílý s textem.'],['/odznak','Velký text v rámečku na hrudi a popisek pod ním.'],['/trojice','Velké slovo a malé řádky nad ním a pod ním.'],['/rozostreni','Přechod: obraz se rozmaže a zaostří.'],['/vir','Přechod: otočení se zoomem.'],['/zablesk','Přechod: bílý záblesk.'],['/svih','Přechod: švih s rozmazáním na střihu.'],['/otres','Efekt: zatřesení při dopadu pointy.'],['/zrno','Efekt: filmové zrno.'],['/vineta','Efekt: ztmavení okrajů.'],['/rgb','Efekt: rozklad barev, jen na přání.']];
+const SK=[['reel','Celý systém: střih, grafika, studio, render','ok','Hlavní'],['hyperframes, hyperframes-cli, hyperframes-registry','Grafika z HTML, kterou engine neumí (~450 hotových bloků). Potřebuje Node.js.','ok','Užitečné'],['b-roll','Stock záběry z Pexels a Pixabay jako prostřihy (jen se souhlasem).','ok','Užitečné'],['rough-cut, storyboard, style-sampling, reverse-any-video, motion-graphics, media-use','Střih, storyboard a styly jiným způsobem než systém.','mid','Volitelné'],['acestep (6×)','Generování a úpravy hudby (ACE-Step).','off','Navíc'],['openscreen (7×)','Záznamy obrazovky a demo videa aplikací.','off','Navíc']];
+document.getElementById('styly').innerHTML=STYLY.map(([id,n,p,pal])=>`<div class="vid" data-v="inspirace/${id}.mp4"><img loading="lazy" src="inspirace/${id}.jpg" alt=""><div><b>${n}</b><span>${p}</span><div class="pal">${PAL[pal].slice(1).map(c=>`<i style="background:${c}"></i>`).join('')}</div></div></div>`).join('');
+document.getElementById('palety').innerHTML=Object.values(PAL).map(([n,...c])=>`<div class="box"><b style="font-size:14px">${n}</b><div class="pal">${c.map(x=>`<i style="background:${x};height:26px"></i>`).join('')}</div></div>`).join('');
+document.getElementById('kat').innerHTML='<tr><th>Název</th><th>Co to je</th></tr>'+KAT.map(([n,p])=>`<tr><td class="n">${n}</td><td>${p}</td></tr>`).join('');
+document.getElementById('sk').innerHTML='<tr><th>Skill</th><th>K čemu</th><th>Potřeba</th></tr>'+SK.map(([n,p,c,l])=>`<tr><td class="n">${n}</td><td>${p}</td><td><span class="tag t-${c}">${l}</span></td></tr>`).join('');
+const close=()=>{modal.classList.remove('on');mv.pause();mv.removeAttribute('src');mv.load()};
+document.querySelectorAll('[data-v]').forEach(d=>d.onclick=()=>{mv.src=d.dataset.v;modal.classList.add('on');mv.play()});
+mx.onclick=close;modal.onclick=e=>{if(e.target===modal)close()};document.onkeydown=e=>{if(e.key==='Escape')close()};
+</script>
+</body>
+</html>

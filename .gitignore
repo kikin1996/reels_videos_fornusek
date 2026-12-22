@@ -2,6 +2,8 @@
 /*/
 !/_system/
 !/.claude/
+# ukazky stylu (synteticky hlas, bez osob)
+!/inspirace/
 # zvuky: licence neověřená, nepublikovat
 _system/hudba/
 _system/sfx/
@@ -11,6 +13,7 @@ __pycache__/
 *.mov
 *.wav
 .cache/
+!/inspirace/*.mp4
 
 # sablony obsahuji texty a snimky z videi klientu
 _system/sablony/
@@ -19,7 +22,7 @@ _system/zvuky_vyber.json
 
 
 # python prostredi
-.venv/
+.venv
 
 # API klice (nikdy do gitu)
 _system/klice.env
